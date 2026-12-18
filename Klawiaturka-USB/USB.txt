@@ -1,0 +1,5 @@
+Klawiaturka 3.0 • macOS
+Rozpakuj archiwum. W Terminalu wpisz python3 i spację, przeciągnij plik usb.py do okna Terminala i naciśnij Enter.
+Wymagany jest Python 3 oraz Arduino CLI (program sprawdza też pakiet Arduino IDE w Aplikacjach). Użyj zainstalowanego pakietu ESP32 4.0.0 i przy RGB biblioteki Adafruit NeoPixel. Gdy CLI nie widzi płytki, skorzystaj z pobranego .ino w działającym Arduino IDE.
+Pozostaw Terminal otwarty. Lokalna strona działa tylko na tym Macu, pod http://127.0.0.1:8765/. Możesz zaimportować profil JSON ze strony GitHub Pages. Wybierz port USB, sprawdź układ, kliknij Kompiluj, a potem Wgraj przez USB. Zamknij monitor portu szeregowego przed wgraniem.
+Profil kompilacji to ESP32C6 Dev Module, Zigbee ED, Zigbee 4 MB z SPIFFS, USB CDC. Przed wgraniem zachowaj kopię działającego programu. Zmiana partycji może naruszyć dane. Wybranie złego portu może nadpisać program na innej płytce. Po zakończeniu użyj Ctrl+C w Terminalu.

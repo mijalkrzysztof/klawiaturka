@@ -1,0 +1,6 @@
+# Klawiaturka 3.0
+Dla mijalkrzysztof/klawiaturka i publikacji z main / (root) wgraj tylko plik index.html z głównego katalogu paczki. Zachowaj dokładną nazwę. Nie usuwaj repozytorium i nie zmieniaj źródła działającej strony. Po aktualizacji odśwież stronę przez Cmd+Shift+R.
+Przygotowanie klawiatury v3.0 zachowuje modele KB2 i protokół integracji v2.0. Jeśli integracja działa, nie musisz jej wymieniać. Wczytanie konfiguracji na stronie nie wgrywa programu do urządzenia.
+Użyj przycisku Pobierz szkic Arduino lub otwórz sekcję USB. Dla macOS rozpakuj Klawiaturka-USB.zip i przeczytaj USB.txt. Wersja USB jest testowa. Sprawdź najpierw kompilację i użyj płytki testowej. Włączenie RGB uruchamia podświetlenie w firmware przy aktywności, a przy czasie 0 także po uruchomieniu. Sprawdź zasilanie i piny przed włączeniem. Dla efektu stan encji potrzebna jest synchronizacja z HA.
+Schemat pokazuje połączenia logiczne matrycy. Dostępność GPIO zweryfikuj na płytce. Jasność RGB ograniczono do 25%. Wczytanie profilu wymaga ponownego potwierdzenia zasilania RGB.
+W katalogu źródłowym polecenie python3 build.py generuje docs/index.html i Klawiaturka-USB.zip. Wykonaj node test.cjs i python3 tests/test_usb.py. Plik firmware to szablon 2.0, zmiany 3.0 nakłada funkcja tune. INSTRUKCJA.md opisuje podstawową integrację w wersji 2.0.

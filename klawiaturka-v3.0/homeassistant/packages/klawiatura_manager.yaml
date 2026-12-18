@@ -1,0 +1,4 @@
+klawiatura_manager:
+  base_topic: zigbee2mqtt
+  discovery_prefix: homeassistant
+  include_legacy: false
